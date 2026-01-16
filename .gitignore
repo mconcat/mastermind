@@ -1,0 +1,13 @@
+# Local Claude settings (may contain personal paths)
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+/tmp/
+
+# Node modules (if any)
+node_modules/

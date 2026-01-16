@@ -1,0 +1,9 @@
+{
+  "name": "mm",
+  "version": "0.1.0",
+  "description": "Multi-project progress tracking and management via Claude Code session analysis",
+  "author": {
+    "name": "mconcat"
+  },
+  "keywords": ["project-management", "session-tracking", "progress", "obsidian"]
+}

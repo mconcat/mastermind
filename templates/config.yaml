@@ -1,0 +1,9 @@
+# Mastermind Configuration
+# List your monitored projects here
+
+projects:
+  # Example project entry:
+  # my-webapp:
+  #   path: /path/to/my-webapp
+  #   description: Optional description of the project
+

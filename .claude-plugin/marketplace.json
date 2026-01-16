@@ -1,0 +1,23 @@
+{
+  "name": "mastermind",
+  "owner": {
+    "name": "mconcat"
+  },
+  "metadata": {
+    "description": "Multi-project progress tracking via Claude Code session analysis",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "mm",
+      "source": "./",
+      "description": "Multi-project progress tracking and management via Claude Code session analysis",
+      "version": "0.1.0",
+      "author": {
+        "name": "mconcat"
+      },
+      "keywords": ["project-management", "session-tracking", "progress", "obsidian"],
+      "category": "productivity"
+    }
+  ]
+}
